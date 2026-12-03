@@ -1,5 +1,3 @@
-nextflow.preview.output = true
-
 workflow {
 
     main:

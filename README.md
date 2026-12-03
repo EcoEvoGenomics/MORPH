@@ -39,7 +39,7 @@ Unlike XENO and RIPLEY, MORPH enforces no contig naming scheme of its own. So if
 
 ## Quickstart
 ### Installation
-Please refer to the [XENO documentation](https://github.com/EcoEvoGenomics/XENO#installation) for applicable instructions.
+MORPH was built with Nextflow v. 25.10 (tested on 25.10.2). Please refer to the [XENO documentation](https://github.com/EcoEvoGenomics/XENO#installation) for applicable instructions.
 
 ### Input
 The reference genome sequence must be in uncompressed `.fasta` format and the annotation file in uncompressed `.gff` format. The only separate input is a tab-delimited file with contig name replacements. Original contig names should appear in the first column, and new contig names in the second. For instance, for the [*Passer domesticus* reference genome assembly](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_036417665.1/):
@@ -96,11 +96,11 @@ Outputs are published to `MORPH/output`. Remember that it is best to use a job s
 
 ## Third-party software
 Thank you for using MORPH. We kindly encourage you to cite the following resources where appropriate:
-- [Nextflow v. 25.04.6](https://doi.org/10.1038/nbt.3820)
+- [Nextflow v. 25.10.2](https://doi.org/10.1038/nbt.3820)
 - [bwa v 0.7.17](https://doi.org/10.48550/arXiv.1303.3997)
 - [SAMtools v. 1.17](https://doi.org/10.1093/gigascience/giab008)
 
 The script section in process [`RENAME_REFERENCE_CONTIGS`](MORPH.nf) was developed with assistance of [GLM 5.2](https://gpt.uio.no/en), an open-weight reasoning model hosted on [NTNU](https://www.ntnu.no/) infrastructure.
 
 ---
-MORPH v. 1.0.1 | 2026 | Erik Sandertun Røed | https://github.com/EcoEvoGenomics/MORPH
+MORPH v. 1.0.2 | 2026 | Erik Sandertun Røed | https://github.com/EcoEvoGenomics/MORPH
